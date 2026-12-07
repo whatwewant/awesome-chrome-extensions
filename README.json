@@ -973,5 +973,16 @@
       "文章同步", "公众号",
       "掘金", "知乎", "今日头条"
     ]
+  },
+  "UnReposter": {
+    "id": "nhmpbbpmbfnllcfafikcdiheoeafooba",
+    "type": "extension",
+    "name": "UnReposter",
+    "shortName": "UnReposter",
+    "description": "批量删除你在 TikTok 和 Instagram 上的转发",
+    "url": "https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba",
+    "tags": [
+      "TikTok", "Instagram", "repost", "转发"
+    ]
   }
 }
