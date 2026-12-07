@@ -60,6 +60,7 @@
 * [Advertising Terminator](https://chrome.google.com/webstore/detail/fpdnjdlbdmifoocedhkighhlbchbiikl): 国内去广告最好用的Chrome插件
 * [Console Importer](https://chrome.google.com/webstore/detail/hgajpakhafplebkdljleajgbpdmplhie): 很方便的在你的Chrome中体验 NPM Package 和 在线js/css
 * [Coplay](https://chrome.google.com/webstore/detail/heolgpojkkeacaokbpolhalhlaidpkkc): 同步视频播放
+* [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba): 批量删除你在 TikTok 和 Instagram 上的转发
 
 ### 丰富首页（HomePage）
 * [掘金](https://chrome.google.com/webstore/detail/lecdifefmmfjnjjinhaennhdlmcaeeeb): 为设计师、程序员、产品经理每日发现优质内容
